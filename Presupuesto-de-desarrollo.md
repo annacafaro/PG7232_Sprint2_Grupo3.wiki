@@ -1,0 +1,1 @@
+lista de componentes y precios
