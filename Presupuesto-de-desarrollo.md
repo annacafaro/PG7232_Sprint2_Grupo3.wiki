@@ -4,7 +4,7 @@ Considerando la viabilidad y la reducción de costos que ofrece la fabricación 
 
 En la siguiente tabla, se muestra la lista de componentes requeridos para el desarrolo, su costo unitario y el costo por componentes por la compra de 10.000 items. 
 
-![tabla costos](https://github.com/annacafaro/PG7232_Sprint2_Grupo3/blob/main/tabla_costos.PNG)
+![tabla costos](https://github.com/annacafaro/PG7232_Sprint2_Grupo3/blob/main/presupuesto.PNG)
 
 Para conocer las características de cada componente y el criterio de selección para cada uno, ir al siguiente [enlace](https://github.com/annacafaro/PG7232_Sprint2_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes).
 
