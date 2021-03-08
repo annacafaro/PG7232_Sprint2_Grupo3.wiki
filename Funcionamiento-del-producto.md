@@ -3,3 +3,5 @@ El circuito diseñado para el producto consta de dos sensores analógicos, de te
 Para el control del LED mediante los sensores analógicos, se fija un valor de umbral (threshold) que en comparación con los valores medidos por los sensores se activan las luces disponibles para la iluminación del producto final. 
 
 ![circuito](https://github.com/annacafaro/PG7232_Sprint2_Grupo3/blob/main/circuito.jpeg)
+
+La modalidad de control de apagado mediante tiempos fijos, no pudo implementarse debido a que el microcontrolador seleccionado no dispone de la configuración de periféricos necesaria para el control de los LEDs WS2812B seleccionados para el diseño de iluminación de la lámpara. Se probó la migración a otros microcontroladores disponibles en Proteus (por ejemplo, el PIC16F18855 y PIC18F23K22), según la documentación disponible y se presentaron complicaciones en la configuración y compilación del proyecto. 
