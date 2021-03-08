@@ -5,9 +5,20 @@ Los componentes requeridos para el el módulo de la electrónica del producto y 
 ---
 ## Microcontrolador
 
-Fabricante:   
-Modelo: 
+Fabricante: Microchip      
+Modelo: PIC12F1571    
+Microcontrolador de baja potencia con características: [1]
+* Dispone de tres PWM de 16bits con temporizadores independientes para iluminación LED y periféricos centrales independientes. 
+* Cantidad de pines: 8
+* Voltaje de operación: 1,80 – 5,50 V
+* Tamaño de la memoria: 1,75KB
+* Tipo de memoria: Flash
+* Tamaño de memoria no-volátil (SRAM): 128B
+* Velocidad del CPU: 8 MIPS/DMIPS
+* Corriente de operación: 30μA/MHz a 1,80V Typ.
+* Modo de suspensión: 20nA a 1,80V Typ.
 
+<img src="https://www.microchip.com/_images/products/medium/601a865f81532dea0773f35c681d1814.png" alt="drawing" width="200"/>
 
 [detallar el tamaño del codigo, espacio en memoria utilizado]
 
