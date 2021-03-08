@@ -6,7 +6,7 @@ En la siguiente tabla, se muestra la lista de componentes requeridos para el des
 
 [TABLA]
 
-Para conocer las características de cada componente y el criterio de selección para cada uno, ir al siguiente [enlace](https://github.com/annacafaro/PG7232_Sprint2_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes)
+Para conocer las características de cada componente y el criterio de selección para cada uno, ir al siguiente [enlace](https://github.com/annacafaro/PG7232_Sprint2_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes).
 
 
 ## Referencias
